@@ -1,5 +1,3 @@
-Welcome to the rockpaperscissors wiki!
-
 ### Why did I create this project ?
 * For having fun on cold & dark winter weekends.
 * To explore various aspects of building a Microservice.
